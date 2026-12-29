@@ -3,100 +3,125 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Donate - Stop the Data Center in Monrovia</title>
+  <title>Donate - Protect Against the Data Center in Monrovia</title>
   <meta name="description" content="Support our fight to stop the data center development in Monrovia. Your donation funds legal action, community outreach, and events.">
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://protectmorgancounty.org/donate.html">
-  <meta property="og:title" content="Donate - Stop the Data Center in Monrovia">
+  <meta property="og:title" content="Donate - Protect Against the Data Center in Monrovia">
   <meta property="og:description" content="Support our fight to stop the data center development in Monrovia. Your donation funds legal action, community outreach, and events.">
   <meta property="og:image" content="https://protectmorgancounty.org/families.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preload" href="fonts/overpass-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
-    <header class="navbar">
-        <h1><a href="index.html">Stop the Data Center</a></h1>
-        <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
-        <nav id="menu" role="navigation" aria-label="Main navigation">
-          <a href="index.html">Home</a>
-          <a href="backstory.html">Back Story</a>
-          <a href="arguments.html">Take Action</a>
-          <a href="events.html">Events</a>
-          <a href="library.html">PDF Library</a>
-          <a href="order.html">Order</a>
-          <a href="donate.html">Donate</a>
-        </nav>
-      </header>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-      <div class="page-hero">
-        <img src="families.jpg" alt="Local families standing together in solidarity" loading="eager">
-        <h2>Support Our Fight</h2>
-      </div>
-  
-<main id="main-content">
+  <header class="site-header">
     <div class="container">
-      <section>
-        <h2>Your Support Makes a Difference</h2>
-        <p>Fighting a large industrial development requires resources. Your donation directly supports our community's efforts to protect our water, air, and quality of life.</p>
-        
-        <h3>How Your Donation Helps:</h3>
-        <ul>
-          <li><strong>Legal Action:</strong> Environmental lawyers and permit challenges</li>
-          <li><strong>Community Outreach:</strong> Flyers, signs, and educational materials</li>
-          <li><strong>Event Organization:</strong> Town halls, protests, and community meetings</li>
-          <li><strong>Research & Documentation:</strong> Environmental impact studies and expert testimony</li>
-          <li><strong>Media Campaign:</strong> Advertising and awareness efforts</li>
-        </ul>
-      </section>
+      <a class="site-name" href="index.html">Protect Against the Data Center</a>
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <nav id="menu" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="backstory.html">Back Story</a>
+        <a href="arguments.html">Take Action</a>
+        <a href="events.html">Events</a>
+        <a href="library.html">PDF Library</a>
+        <a href="order.html">Order</a>
+        <a href="donate.html" aria-current="page" class="nav-donate">Donate</a>
+      </nav>
+    </div>
+  </header>
 
-      <section style="background: var(--panel); padding: 2rem; border-radius: 12px; margin: 2rem 0;">
-        <h3 style="text-align: center; margin-bottom: 2rem;">Support Our Campaign</h3>
-        <p style="text-align: center; margin-bottom: 2rem;">We have two specific fundraising campaigns to support different aspects of our fight:</p>
-        
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-          <div style="background: var(--bg); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--line); text-align: center;">
-            <h4 style="color: var(--red); margin-bottom: 1rem;">Legal Action Fund</h4>
-            <p style="margin-bottom: 1.5rem;">Support our legal challenges and environmental lawyers fighting the data center development through the courts.</p>
-            <a class="btn btn-primary" href="https://www.gofundme.com/f/support-legal-action-to-oppose-morgan-county-data-center" target="_blank" rel="noopener noreferrer">Support Legal Fund</a>
-          </div>
-          
-          <div style="background: var(--bg); padding: 1.5rem; border-radius: 8px; border: 1px solid var(--line); text-align: center;">
-            <h4 style="color: var(--red); margin-bottom: 1rem;">Marketing & Web Development</h4>
-            <p style="margin-bottom: 1.5rem;">Fund community outreach, advertising, website maintenance, and educational materials to spread awareness.</p>
-            <a class="btn btn-donate" href="https://www.gofundme.com/f/protecting-monrovia-donate-to-help-stop-the-data-center" target="_blank" rel="noopener noreferrer">Support Marketing Fund</a>
+  <main id="main-content" tabindex="-1">
+
+    <section class="gantry gantry--page">
+      <div class="container gantry__signs">
+        <div class="sign sign--main">
+          <div class="sign__face">
+            <h1>Support Our Fight</h1>
           </div>
         </div>
-        
-        <p style="text-align: center; margin-top: 2rem; font-style: italic; color: var(--muted);">Every contribution, no matter the size, helps our community fight back against this harmful development.</p>
-      </section>
+        <div class="sign photo">
+          <img src="images/families-large.webp" srcset="images/families-800.webp 800w, images/families-large.webp 1600w" sizes="(max-width: 860px) 92vw, 520px" width="1600" height="1067" alt="Local families standing together in solidarity">
+        </div>
+      </div>
+    </section>
 
-      <section>
-        <h3>Other Ways to Help</h3>
-        <p>Can't donate right now? There are many other ways to support our cause:</p>
-        <ul>
+    <section class="section section--first">
+      <div class="container">
+        <h2>Support Our Campaign</h2>
+        <p class="lead">We have two specific fundraising campaigns to support different aspects of our fight:</p>
+        <div class="funds">
+          <div class="sign fund">
+            <div class="sign__face">
+              <h3>Legal Action Fund</h3>
+              <p>Support our legal challenges and environmental lawyers fighting the data center development through the courts.</p>
+            </div>
+            <a class="exit" href="https://www.gofundme.com/f/support-legal-action-to-oppose-morgan-county-data-center" target="_blank" rel="noopener noreferrer">Support Legal Fund <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+          </div>
+          <div class="sign fund">
+            <div class="sign__face">
+              <h3>Marketing &amp; Web Development</h3>
+              <p>Fund community outreach, advertising, website maintenance, and educational materials to spread awareness.</p>
+            </div>
+            <a class="exit" href="https://www.gofundme.com/f/protecting-monrovia-donate-to-help-stop-the-data-center" target="_blank" rel="noopener noreferrer">Support Marketing Fund <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+          </div>
+        </div>
+        <p>Every contribution, no matter the size, helps our community fight back against this harmful development.</p>
+      </div>
+    </section>
+
+    <section class="section section--shoulder">
+      <div class="container split">
+        <div>
+          <h2>Your Support Makes a Difference</h2>
+          <p class="lead">Fighting a large industrial development requires resources. Your donation directly supports our community's efforts to protect our water, air, and quality of life.</p>
+        </div>
+        <div>
+          <h3>How Your Donation Helps:</h3>
+          <ul class="terms">
+            <li><strong>Legal Action:</strong> Environmental lawyers and permit challenges</li>
+            <li><strong>Community Outreach:</strong> Flyers, signs, and educational materials</li>
+            <li><strong>Event Organization:</strong> Town halls, protests, and community meetings</li>
+            <li><strong>Research & Documentation:</strong> Environmental impact studies and expert testimony</li>
+            <li><strong>Media Campaign:</strong> Advertising and awareness efforts</li>
+
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="stack">
+          <h3>Other Ways to Help</h3>
+          <p>Can't donate right now? There are many other ways to support our cause:</p>
+          <div class="button-row">
+            <a class="button" href="events.html">See Upcoming Events</a>
+            <a class="button button--outline" href="backstory.html">Learn More</a>
+          </div>
+        </div>
+        <ul class="checks">
           <li>Sign and share our petition</li>
           <li>Attend town hall meetings and community events</li>
           <li>Volunteer for canvassing and outreach</li>
           <li>Share our message on social media</li>
           <li>Contact local officials and representatives</li>
           <li>Talk to your neighbors about the issue</li>
+
         </ul>
-        
-        <div style="text-align: center; margin-top: 2rem;">
-          <a class="btn btn-primary" href="events.html">See Upcoming Events</a>
-          <a class="btn btn-primary" href="backstory.html">Learn More</a>
-        </div>
-      </section>
-    </div>
+      </div>
+    </section>
+
   </main>
-  
-  <footer>
-    <p>© 2026 Stop the Data Center in Monrovia</p>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Protect Morgan County &nbsp;·&nbsp; <a href="https://www.facebook.com/people/Protect-Morgan-County/61580043022168/" target="_blank" rel="noopener noreferrer">Facebook</a> &nbsp;·&nbsp; <a href="mailto:info@protectmorgancounty.org">info@protectmorgancounty.org</a></p>
+    </div>
   </footer>
-  <script src="script.js"></script>
 </body>
 </html>

@@ -3,227 +3,253 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Take Action - Stop the Data Center in Monrovia</title>
+  <title>Take Action - Protect Against the Data Center in Monrovia</title>
   <meta name="description" content="Find your path to help stop the Monrovia Data Center. Choose your area of interest - Environmental, Legal, Political, Health, Business, Civic Action, or Fundraising.">
   <meta name="keywords" content="take action, stop data center, environmental protection, legal action, political advocacy, community organizing">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://protectmorgancounty.org/arguments.html">
-  <meta property="og:title" content="Take Action - Stop the Data Center">
+  <meta property="og:title" content="Take Action - Protect Against the Data Center">
   <meta property="og:description" content="Find your path to help stop the Monrovia Data Center. Multiple ways to get involved and make a difference.">
   <meta property="og:image" content="https://protectmorgancounty.org/data-center.jpg">
   
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preload" href="fonts/overpass-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  
-  <header class="navbar">
-    <h1><a href="index.html">Stop the Data Center</a></h1>
-    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
-    <nav id="menu" role="navigation" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="backstory.html">Back Story</a>
-      <a href="arguments.html">Take Action</a>
-      <a href="events.html">Events</a>
-      <a href="library.html">PDF Library</a>
-      <a href="order.html">Order</a>
-      <a href="donate.html">Donate</a>
-    </nav>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="site-name" href="index.html">Protect Against the Data Center</a>
+      <button type="button" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="menu">☰</button>
+      <nav id="menu" class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="backstory.html">Back Story</a>
+        <a href="arguments.html" aria-current="page">Take Action</a>
+        <a href="events.html">Events</a>
+        <a href="library.html">PDF Library</a>
+        <a href="order.html">Order</a>
+        <a href="donate.html" class="nav-donate">Donate</a>
+      </nav>
+    </div>
   </header>
 
-  <div class="page-hero">
-    <img src="volunteers.jpg" alt="Community volunteers taking action" loading="eager">
-    <h2>Take Action</h2>
-  </div>
+  <main id="main-content" tabindex="-1">
 
-  <main id="main-content">
+    <section class="gantry gantry--page">
+      <div class="container gantry__signs">
+        <div class="sign sign--main">
+          <div class="sign__face">
+            <h1>Take Action</h1>
+          </div>
+        </div>
+        <div class="sign photo">
+          <img src="images/volunteers-large.webp" srcset="images/volunteers-800.webp 800w, images/volunteers-large.webp 1600w" sizes="(max-width: 860px) 92vw, 520px" width="1600" height="1067" alt="Community volunteers taking action">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--first">
+      <div class="container split">
+        <div class="stack">
+          <h2>Which Side of the Fight Are You Interested In?</h2>
+          <p>There are many ways to help protect Morgan County from this harmful data center development. Choose the area that matches your interests and skills to make the biggest impact in our fight.</p>
+          <p class="callout"><strong>Every person who gets involved makes our community stronger!</strong></p>
+        </div>
+        <nav class="sign" aria-label="Areas of interest">
+          <div class="sign__face routes junction">
+            <a href="#environmental">Environmental <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+            <a href="#legal">Legal <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+            <a href="#business-economics">Business & Economics <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+            <a href="#political">Political <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+            <a href="#human-health">Human Health <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+            <a href="#civic-action-outreach">Civic Action / Outreach <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+            <a href="#fundraising">Fundraising <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h19M13 4l8 8-8 8"/></svg></a>
+          </div>
+        </nav>
+      </div>
+    </section>
+
     <div class="container">
-      <section class="intro-section">
-        <h2>Which Side of the Fight Are You Interested In?</h2>
-        <p>There are many ways to help protect Morgan County from this harmful data center development. Choose the area that matches your interests and skills to make the biggest impact in our fight.</p>
-        <div class="urgency-banner">
-          <strong>Every person who gets involved makes our community stronger!</strong>
-        </div>
-      </section>
-
-      <section class="action-categories">
-        
-        <div class="action-category">
-          <div class="category-icon">🌱</div>
-          <h3>Environmental</h3>
-          <div class="category-content">
+        <section class="issue-row" id="environmental">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M50 72V50M50 58c-14 0-18-9-18-20 12 0 18 7 18 20zM50 52c0-12 6-19 18-19 0 12-5 19-18 19z"/></svg>
+          <div class="stack">
+            <h3>Environmental</h3>
             <p>The data center threatens our environment through massive water consumption, air pollution from backup generators, noise pollution that disrupts wildlife, and industrial development destroying farmland and natural habitat.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Monitor and document environmental impacts</li>
-                <li>Attend environmental impact hearings</li>
-                <li>Connect with environmental advocacy groups</li>
-                <li>Research water usage data and air quality concerns</li>
-                <li>Document noise pollution in your area</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="mailto:info@protectmorgancounty.org?subject=Environmental Action Interest" class="btn btn-primary">Get Involved in Environmental Action</a>
+            <div class="button-row">
+              <a href="mailto:info@protectmorgancounty.org?subject=Environmental%20Action%20Interest" class="button">Get Involved in Environmental Action</a>
+
             </div>
           </div>
-        </div>
-
-        <div class="action-category">
-          <div class="category-icon">⚖️</div>
-          <h3>Legal</h3>
-          <div class="category-content">
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Monitor and document environmental impacts</li>
+              <li>Attend environmental impact hearings</li>
+              <li>Connect with environmental advocacy groups</li>
+              <li>Research water usage data and air quality concerns</li>
+              <li>Document noise pollution in your area</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-row" id="legal">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M50 28v44M39 72h22M30 38h40M30 38l-7 16h14zM70 38l-7 16h14z"/></svg>
+          <div class="stack">
+            <h3>Legal</h3>
             <p>Legal action is a key battleground for protecting Morgan County against this data center. We're fighting Google and developers who are cutting corners in construction and operation, violating environmental regulations, and pushing through approvals without proper oversight.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Support our legal defense fund</li>
-                <li>Help research zoning and environmental law violations</li>
-                <li>Document permit violations or procedural irregularities</li>
-                <li>Connect with legal professionals willing to help</li>
-                <li>Attend zoning and planning meetings</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="donate.html" class="btn btn-primary">Support Legal Defense Fund</a>
-              <a href="mailto:info@protectmorgancounty.org?subject=Legal Action Interest" class="btn btn-outline">Join Legal Research Team</a>
+            <div class="button-row">
+              <a href="donate.html" class="button">Support Legal Defense Fund</a>
+              <a href="mailto:info@protectmorgancounty.org?subject=Legal%20Action%20Interest" class="button button--outline">Join Legal Research Team</a>
+
             </div>
           </div>
-        </div>
-
-        <div class="action-category">
-          <div class="category-icon">📊</div>
-          <h3>Business & Economics</h3>
-          <div class="category-content">
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Support our legal defense fund</li>
+              <li>Help research zoning and environmental law violations</li>
+              <li>Document permit violations or procedural irregularities</li>
+              <li>Connect with legal professionals willing to help</li>
+              <li>Attend zoning and planning meetings</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-row" id="business-economics">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M31 70h38M37 62V52M50 62V42M63 62V32"/></svg>
+          <div class="stack">
+            <h3>Business & Economics</h3>
             <p>The data center threatens our local economy by consuming massive resources while providing few permanent jobs, straining infrastructure that taxpayers must upgrade, and reducing property values in surrounding areas.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Research economic impact studies</li>
-                <li>Analyze tax incentive packages and their true costs</li>
-                <li>Connect with local business owners opposed to the project</li>
-                <li>Document infrastructure costs borne by taxpayers</li>
-                <li>Research property value impacts from similar projects</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="mailto:info@protectmorgancounty.org?subject=Business & Economics Interest" class="btn btn-primary">Join Economic Analysis Team</a>
+            <div class="button-row">
+              <a href="mailto:info@protectmorgancounty.org?subject=Business%20%26%20Economics%20Interest" class="button">Join Economic Analysis Team</a>
+
             </div>
           </div>
-        </div>
-
-        <div class="action-category">
-          <div class="category-icon">🗳️</div>
-          <h3>Political</h3>
-          <div class="category-content">
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Research economic impact studies</li>
+              <li>Analyze tax incentive packages and their true costs</li>
+              <li>Connect with local business owners opposed to the project</li>
+              <li>Document infrastructure costs borne by taxpayers</li>
+              <li>Research property value impacts from similar projects</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-row" id="political">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M30 50h40v21H30zM42 50V31h16v19M41 57h18"/></svg>
+          <div class="stack">
+            <h3>Political</h3>
             <p>Political action is where we elect representatives that actually protect us instead of serving corporate interests. We need officials who will stand up for communities over profit margins.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Contact your representatives about the data center</li>
-                <li>Attend town halls and public meetings</li>
-                <li>Research candidate positions on development issues</li>
-                <li>Organize voter registration drives</li>
-                <li>Support candidates who prioritize community protection</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="mailto:info@protectmorgancounty.org?subject=Political Action Interest" class="btn btn-primary">Get Involved in Political Action</a>
-              <a href="events.html" class="btn btn-outline">Find Political Events</a>
+            <div class="button-row">
+              <a href="mailto:info@protectmorgancounty.org?subject=Political%20Action%20Interest" class="button">Get Involved in Political Action</a>
+              <a href="events.html" class="button button--outline">Find Political Events</a>
+
             </div>
           </div>
-        </div>
-
-        <div class="action-category">
-          <div class="category-icon">🏥</div>
-          <h3>Human Health</h3>
-          <div class="category-content">
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Contact your representatives about the data center</li>
+              <li>Attend town halls and public meetings</li>
+              <li>Research candidate positions on development issues</li>
+              <li>Organize voter registration drives</li>
+              <li>Support candidates who prioritize community protection</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-row" id="human-health">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M50 32v36M32 50h36"/></svg>
+          <div class="stack">
+            <h3>Human Health</h3>
             <p>The data center threatens public health through air pollution from diesel generators, water contamination risks, noise pollution affecting mental health, and increased truck traffic creating safety hazards for families and children.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Document health impacts from noise and air pollution</li>
-                <li>Connect with healthcare professionals</li>
-                <li>Research health studies from similar facilities</li>
-                <li>Monitor air and water quality</li>
-                <li>Advocate for health impact assessments</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="mailto:info@protectmorgancounty.org?subject=Health Action Interest" class="btn btn-primary">Join Health Advocacy Team</a>
+            <div class="button-row">
+              <a href="mailto:info@protectmorgancounty.org?subject=Health%20Action%20Interest" class="button">Join Health Advocacy Team</a>
+
             </div>
           </div>
-        </div>
-
-        <div class="action-category">
-          <div class="category-icon">📢</div>
-          <h3>Civic Action / Outreach</h3>
-          <div class="category-content">
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Document health impacts from noise and air pollution</li>
+              <li>Connect with healthcare professionals</li>
+              <li>Research health studies from similar facilities</li>
+              <li>Monitor air and water quality</li>
+              <li>Advocate for health impact assessments</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-row" id="civic-action-outreach">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M30 45v11h9l22 11V34L39 45zM41 57l3 13M69 44c4 4 4 9 0 13"/></svg>
+          <div class="stack">
+            <h3>Civic Action / Outreach</h3>
             <p>Community outreach is essential for building the grassroots movement needed to stop this project. We need people to spread awareness, organize neighbors, and build the coalition necessary to protect our community.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Canvass neighborhoods to inform residents</li>
-                <li>Organize community meetings and events</li>
-                <li>Manage social media campaigns</li>
-                <li>Create and distribute flyers and materials</li>
-                <li>Coordinate volunteer activities</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="mailto:info@protectmorgancounty.org?subject=Civic Action Interest" class="btn btn-primary">Join Outreach Team</a>
-              <a href="events.html" class="btn btn-outline">Find Volunteer Opportunities</a>
+            <div class="button-row">
+              <a href="mailto:info@protectmorgancounty.org?subject=Civic%20Action%20Interest" class="button">Join Outreach Team</a>
+              <a href="events.html" class="button button--outline">Find Volunteer Opportunities</a>
+
             </div>
           </div>
-        </div>
-
-        <div class="action-category">
-          <div class="category-icon">💰</div>
-          <h3>Fundraising</h3>
-          <div class="category-content">
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Canvass neighborhoods to inform residents</li>
+              <li>Organize community meetings and events</li>
+              <li>Manage social media campaigns</li>
+              <li>Create and distribute flyers and materials</li>
+              <li>Coordinate volunteer activities</li>
+            </ul>
+          </div>
+        </section>
+        <section class="issue-row" id="fundraising">
+          <svg class="pictogram" viewBox="0 0 100 100" aria-hidden="true"><rect class="plate" x="17" y="17" width="66" height="66" rx="8" transform="rotate(45 50 50)"/><rect class="rim" x="21" y="21" width="58" height="58" rx="5" transform="rotate(45 50 50)"/><path class="mark" transform="translate(50 50) scale(.72) translate(-50 -50)" d="M60 40c-2-5-6-6-10-6-6 0-10 3-10 8 0 11 20 5 20 16 0 5-4 8-10 8-5 0-9-2-10-7M50 28v44"/></svg>
+          <div class="stack">
+            <h3>Fundraising</h3>
             <p>Fighting corporate interests requires resources for legal action, research, outreach materials, and organizing efforts. Every donation helps level the playing field against well-funded developers.</p>
-            <div class="action-items">
-              <h4>How You Can Help:</h4>
-              <ul>
-                <li>Make personal donations to support the fight</li>
-                <li>Organize local fundraising events</li>
-                <li>Reach out to potential major donors</li>
-                <li>Apply for grants from environmental foundations</li>
-                <li>Coordinate online fundraising campaigns</li>
-              </ul>
-            </div>
-            <div class="category-actions">
-              <a href="donate.html" class="btn btn-primary">Donate Now</a>
-              <a href="mailto:info@protectmorgancounty.org?subject=Fundraising Interest" class="btn btn-outline">Join Fundraising Team</a>
+            <div class="button-row">
+              <a href="donate.html" class="button">Donate Now</a>
+              <a href="mailto:info@protectmorgancounty.org?subject=Fundraising%20Interest" class="button button--outline">Join Fundraising Team</a>
+
             </div>
           </div>
-        </div>
+          <div>
+            <h4>How You Can Help:</h4>
+            <ul class="checks">
+              <li>Make personal donations to support the fight</li>
+              <li>Organize local fundraising events</li>
+              <li>Reach out to potential major donors</li>
+              <li>Apply for grants from environmental foundations</li>
+              <li>Coordinate online fundraising campaigns</li>
+            </ul>
+          </div>
+        </section>
+    </div>
 
-      </section>
-
-      <section class="multi-action-section">
-        <div class="action-card">
+    <section class="notice">
+      <div class="container">
+        <div class="notice__text">
           <h3>Ready to Take Multiple Actions?</h3>
           <p>The most effective advocates work across multiple areas. You can sign our petition, attend events, donate, and get involved in specific issue areas that match your interests and skills.</p>
-          <div class="action-buttons">
-            <a href="https://www.change.org/p/stop-the-data-center-monrovia" target="_blank" class="btn btn-primary">Sign Petition</a>
-            <a href="events.html" class="btn btn-primary">Attend Events</a>
-            <a href="donate.html" class="btn btn-donate">Support Legal Fund</a>
-            <a href="mailto:info@protectmorgancounty.org?subject=General Interest - Multiple Areas" class="btn btn-outline">Get Involved Now</a>
-          </div>
         </div>
-      </section>
-    </div>
+        <div class="button-row">
+          <a href="https://www.change.org/p/stop-the-data-center-monrovia" target="_blank" rel="noopener noreferrer" class="button button--asphalt">Sign Petition</a>
+          <a href="events.html" class="button button--asphalt">Attend Events</a>
+          <a href="donate.html" class="button button--white">Support Legal Fund</a>
+          <a href="mailto:info@protectmorgancounty.org?subject=General%20Interest%20-%20Multiple%20Areas" class="button button--asphalt">Get Involved Now</a>
+
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer>
-    <p>© 2026 Stop the Data Center in Monrovia</p>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Protect Morgan County &nbsp;·&nbsp; <a href="https://www.facebook.com/people/Protect-Morgan-County/61580043022168/" target="_blank" rel="noopener noreferrer">Facebook</a> &nbsp;·&nbsp; <a href="mailto:info@protectmorgancounty.org">info@protectmorgancounty.org</a></p>
+    </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
